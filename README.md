@@ -1,4 +1,4 @@
-# RT-SMS-ML
+# RT-SMS-DL
 Code for training a deep artifact suppression reconstruction method for SMS bSSFP imaging, as described in "Rapid online deep artifact suppression for real-time spiral bSSFP CMR with blipped-CAIPI simultaneous multi-slice imaging at 1.5 T".
 
 ----------------------------------------------------
@@ -15,7 +15,6 @@ To securely install and run the code in this repository:
 2) Navigate to the project folder in Visual Studio Code
 
 3) "Reopen the folder in container" to run the devcontainer
-
 
 
 Training a model 
