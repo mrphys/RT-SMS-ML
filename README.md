@@ -1,4 +1,4 @@
-# RT-SMS-DL
+# RT-SMS-ML
 Code for training a deep artifact suppression reconstruction method for SMS bSSFP imaging, as described in "Rapid online deep artifact suppression for real-time spiral bSSFP CMR with blipped-CAIPI simultaneous multi-slice imaging at 1.5 T".
 
 ----------------------------------------------------
